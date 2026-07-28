@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Firebase Auth Demo</title>
+</head>
+<body>
+
+  <h2>Firebase Authentication</h2>
+
+  <!-- Signup Form -->
+  <h3>Sign Up</h3>
+  <input type="email" id="signup-email" placeholder="Email" />
+  <input type="password" id="signup-password" placeholder="Password" />
+  <button onclick="signup()">Sign Up</button>
+
+  <!-- Login Form -->
+  <h3>Login</h3>
+  <input type="email" id="login-email" placeholder="Email" />
+  <input type="password" id="login-password" placeholder="Password" />
+  <button onclick="login()">Login</button>
+
+  <!-- Logout -->
+  <br /><br />
+  <button onclick="logout()">Logout</button>
+
+  <p id="status"></p>
+
+  <!-- Firebase SDKs (CDN) -->
+  <script src="https://www.gstatic.com/firebasejs/12.16.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/12.16.0/firebase-auth-compat.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
