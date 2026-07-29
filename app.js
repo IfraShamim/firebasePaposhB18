@@ -12,6 +12,9 @@ firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 
 function signup() {
+  document.getElementById("loginForm").classList.remove("active");
+  document.getElementById("signupForm").classList.add("active");
+
   const email = document.getElementById("signup-email").value;
   const password = document.getElementById("signup-password").value;
   auth.createUserWithEmailAndPassword(email, password)
@@ -23,7 +26,10 @@ function signup() {
     });
 }
 
-function login() {
+function signin() {
+  document.getElementById("signupForm").classList.remove("active");
+  document.getElementById("loginForm").classList.add("active");
+
   const email = document.getElementById("login-email").value;
   const password = document.getElementById("login-password").value;
   auth.signInWithEmailAndPassword(email, password)
